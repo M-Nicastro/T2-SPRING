@@ -1,0 +1,18 @@
+{
+  "brainweb_dir": "/path/to/brainweb/subjects",
+  "invivo_dir": "/path/to/t2spring_invivo_dataset",
+  "results_dir": "/path/to/results",
+  "invivo": {
+    "test_images_dir": "images_t2mc_test",
+    "retest_images_dir": "images_t2mc_retest",
+    "template": "template/template_0T_M_scaled_test_crop.nii",
+    "brain_mask": "template_masks/template_brain_mask_registered.nii.gz",
+    "brain_mask_bet": "template_masks/template_brain_mask_bet.nii",
+    "wm_mask": "template_masks/template_wm_mask_0.5_registered.nii.gz",
+    "gm_mask": "template_masks/template_gm_mask_0.5_cortical_registered.nii.gz",
+    "raw_images_dir": "images",
+    "normalized_images_dir": "images_normalized",
+    "registration_brain_mask": "template_masks/template_brain_mask.nii",
+    "registration_output_dir": "t2_mapping_registration"
+  }
+}

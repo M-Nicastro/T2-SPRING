@@ -1,0 +1,23 @@
+# Python 3.10, Linux with an NVIDIA GPU and CUDA.
+# Versions used for the article (Python 3.10.13, PyTorch with CUDA 12.1). Install the PyTorch build matching
+# your CUDA version first if needed (https://pytorch.org).
+# ImWIP is built from source and needs numpy and cython at build time: install with
+#   pip install numpy==1.26.2 cython==3.0.6
+#   pip install --no-build-isolation -r requirements.txt
+numpy==1.26.2
+scipy==1.14.1
+matplotlib==3.8.2
+torch==2.5.0
+pytorch-minimize==0.0.2                                   # imported as torchmin
+cython==3.0.6                                             # build requirement of ImWIP
+imwip @ git+https://github.com/RendersJens/ImWIP.git@v1.1    # ImWIP 1.1.0 (not on PyPI); numba backend
+pylops==2.2.0                                             # required by ImWIP
+numba>=0.59.1,<0.60                                       # CUDA backend of ImWIP; range required by pulpy 1.8.8 (the article used 0.67.0)
+pulpy==1.8.8                                              # SLR pulse design
+cuda-python>=12.1,<12.5                                   # NVIDIA driver binding for numba (NUMBA_CUDA_USE_NVIDIA_BINDING=1, needed with CUDA 13 drivers)
+sympy==1.13.1                                             # pinned by torch 2.5.0
+nibabel==5.1.0
+scikit-image==0.23.2
+tqdm==4.66.1
+dipy==1.9.0                                               # MP-PCA noise estimation (normalize_image_range.py)
+cmcrameri==2.0.2                                          # color maps Navia and vikO (Scientific colour maps, Crameri)

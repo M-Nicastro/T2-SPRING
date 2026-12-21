@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# editors and tools
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+
+# results and data are written outside the repository (paths.json); keep stray outputs out of git
+*.nii
+*.nii.gz
+*.pt
+*.npz
+*.pickle

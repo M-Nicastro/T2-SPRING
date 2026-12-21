@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "T2-SPRING"
+abstract: >-
+  T2 super-resolution reconstruction with a slice-resolved extended phase graph model: isotropic
+  high-resolution T2 maps from multi-slice multi-echo spin-echo images with different slice orientations.
+type: software
+license: GPL-3.0-only
+version: 1.0.0
+date-released: 2026-12-21
+repository-code: "https://github.com/M-Nicastro/T2-SPRING"
+keywords:
+  - quantitative MRI
+  - super-resolution reconstruction
+  - T2 mapping
+  - multi-echo spin-echo
+  - slice-resolved extended phase graph
+authors: &authors
+  - family-names: Nicastro
+    given-names: Michele
+    email: michele.nicastro@uantwerpen.be
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Jeurissen
+    given-names: Ben
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Renders
+    given-names: Jens
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Smekens
+    given-names: Céline
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Fuchs
+    given-names: Patrick
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Iuso
+    given-names: Domenico
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Beirinckx
+    given-names: Quinten
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: Poot
+    given-names: Dirk H. J.
+    affiliation: "Biomedical Imaging Group Rotterdam, Erasmus MC, Rotterdam, The Netherlands"
+  - family-names: Sijbers
+    given-names: Jan
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+  - family-names: den Dekker
+    given-names: Arnold J.
+    affiliation: "imec-Vision Lab, Department of Physics, University of Antwerp, Antwerp, Belgium"
+preferred-citation:
+  type: article
+  title: "T2-SPRING: T2 Slice-resolved extended Phase-graph super-Resolution reconstruction for Improved relaxometry mappiNG"
+  authors: *authors
+  # to be completed upon publication:
+  # journal: ""
+  # year:
+  # volume:
+  # doi: ""
+references:
+  - type: article
+    title: "ImWIP: Open-source image warping toolbox with adjoints and derivatives"
+    authors:
+      - family-names: Renders
+        given-names: Jens
+      - family-names: Jeurissen
+        given-names: Ben
+      - family-names: Nguyen
+        given-names: A.-T.
+      - family-names: De Beenhouwer
+        given-names: Jan
+      - family-names: Sijbers
+        given-names: Jan
+    journal: SoftwareX
+    volume: 24
+    start: 101524
+    year: 2023
+    doi: 10.1016/j.softx.2023.101524
