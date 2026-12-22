@@ -226,8 +226,9 @@ changing a setting, set `force_dictionary` and/or `force_map` to `True` in `run_
 
 ## Data availability
 
-The in-vivo data are available from the corresponding author upon request
-(michele.nicastro@uantwerpen.be). The BrainWeb anatomical models can be obtained from
+The in-vivo data (test–retest MS-MESE images and MPRAGE) are available on Zenodo:
+https://doi.org/10.5281/zenodo.25525279 (CC BY 4.0). The folder `images/` of the dataset can be set directly as
+`raw_images_dir` in `paths.json` (see the dataset README). The BrainWeb anatomical models can be obtained from
 https://brainweb.bic.mni.mcgill.ca/brainweb/.
 
 ## License

@@ -57,6 +57,11 @@ preferred-citation:
   # volume:
   # doi: ""
 references:
+  - type: data
+    title: "T2-SPRING in-vivo dataset"
+    authors: *authors
+    doi: 10.5281/zenodo.25525279
+    repository: "https://doi.org/10.5281/zenodo.25525279"
   - type: article
     title: "ImWIP: Open-source image warping toolbox with adjoints and derivatives"
     authors:
