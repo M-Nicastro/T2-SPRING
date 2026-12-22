@@ -1,5 +1,7 @@
 # T2-SPRING
 
+[![DOI](https://zenodo.org/badge/github/1506139106.svg)](https://doi.org/10.5281/zenodo.25526097)
+
 **T2** **S**lice-resolved extended **P**hase-graph super-**R**esolution reconstruction for **I**mproved
 relaxometry mappi**NG** (Nicastro et al.).
 
